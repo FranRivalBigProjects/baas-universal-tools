@@ -1,0 +1,1 @@
+const res=document.getElementById('res');function run(){res.innerText='Queries: '+query.value.split('\n').length;}
